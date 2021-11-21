@@ -2,6 +2,13 @@
 
 The indoor navigation device is a wearable which aims to help those who are visually impaired navigate their everyday life. This specific iteration of the project will focus on a few areas, such as navigation indoors to avoid doors and obstacles. This was inspired by a project at Microsoft called Seeing AI which ideated a prototype virtual assistant using a pair of glasses. There is a [video](https://youtu.be/R2mC-NUAmMk) which provides a quick overview of the same. 
 
+Links to Spaces
+- [Idea and Plan](#idea)
+- [Designs](https://github.com/mahirk/pi-navigation/wiki/Designs-and-Layout)
+
+
+***
+
 
 ## Idea
 
