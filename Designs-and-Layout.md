@@ -2,4 +2,5 @@
 
 ## Sketches
 
-## Conversations and Ideation on design
+## Previous iterations and feedback on design
+
