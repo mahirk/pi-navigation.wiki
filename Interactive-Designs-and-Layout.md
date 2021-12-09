@@ -14,7 +14,7 @@ The inspiration of the headband was a conversation with my partner on a creative
 <img src="https://github.com/mahirk/pi-navigation/blob/main/assets/headband_back.jpg" width=500>
 
 ### Body Camera
-The next idea was akin to the AXON and otehr police equipment which is seen, i.e. the body cameras. For this idea I was able to repurpose the same set up as the headband using the band to prototype as a body strap. While this was a practical idea, and better then the headband, the body camera is not an ideal accessory for a low-sighted user to wear.
+The next idea was akin to the [AXON](https://mma.prnewswire.com/media/1284284/Axon_Body_3_Camera.jpg?w=500) and otehr police equipment which is seen, i.e. the body cameras. For this idea I was able to repurpose the same set up as the headband using the band to prototype as a body strap. While this was a practical idea, and better then the headband, the body camera is not an ideal accessory for a low-sighted user to wear.
 
 <img src="https://github.com/mahirk/pi-navigation/blob/main/assets/body_cam_front.jpg" width=500>
 
