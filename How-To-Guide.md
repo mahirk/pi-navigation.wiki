@@ -78,9 +78,36 @@ There is a second file, called `object_detect.py`, which will run the navigation
 (pi_nav) src/ $ sudo apt -y install qt4-dev-tools libatlas-base-dev libhdf5-103 
 ```
 
+#### Detection
+
+The object detection module uses the COCO dataset from MSFT and a build model, you can download this and unzip this using
+
+```
+(pi_nav) src/ $ wget https://storage.googleapis.com/download.tensorflow.org/models/tflite/coco_ssd_mobilenet_v1_1.0_quant_2018_06_29.zip
+(pi_nav) src/ $ unzip coco_ssd_mobilenet_v1_1.0_quant_2018_06_29.zip -d coco_ssd_mobilenet_v1
+```
+
+### Running
+
+> NOTE: You need to be connected via VNC for object detection to work.
+
+```
+(pi_nav) src/ $ python object_detect.py --modeldir coco_ssd_mobilenet_v1
+```
+
+```
+(pi_nav) src/ $ python object_detect.py -h
+usage: object_detect.py [-h] --modeldir MODELDIR
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --modeldir MODELDIR   Folder the .tflite file is located in
+```
+
 #### FAQ
 
-Q1. What do I do if I get an error of different builds of numpy?
+Q1. What do I do if I get an error of different builds of numpy? `RuntimeError: module compiled against API version 0xe but this version of numpy is 0xd`
+
 You should run the following:
 ```
 (pi_nav) src/ $ pip install numpy -U
