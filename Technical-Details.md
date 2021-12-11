@@ -33,3 +33,5 @@ The file [object_detect.py](https://github.com/mahirk/pi-navigation/blob/main/sr
 ## Inspiration
 
 A lot of inspiration was taken from https://umaine.edu/vemi/wp-content/uploads/sites/220/2018/05/Giudice-in-press-ch15-in-Montello-principles-of-blind-navigation.pdf
+
+The idea of using contours to detect potential labels was found from https://magpi.raspberrypi.com/articles/add-navigation-to-a-low-cost-robot and other hackathon posts 
