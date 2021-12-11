@@ -15,6 +15,11 @@ The system uses contour detection, polynomial and linear regression to estimate 
 - Once the navigation program recognizes the intersection, or distance for the user, it is written to a file
 - This file is then read by a competing program with the responsibility of only reading the file and speaking it to the user. This decoupling helps with the efficiency of the program.
 
+#### Small visualization of the display
+> Note: Dark Blue lines are contours, light blue lines are polynomial regressions and black lines are linear regressions
+
+[![](https://github.com/mahirk/pi-navigation/blob/main/assets/video_comp_2.png)](https://drive.google.com/file/d/1Z7CmCHEMY3694L5DmT28--DhPX-1hUjn/view?usp=sharing)
+
 ### Libraries and Technology used
 - For the polynomial fit, the code uses the skikit learns `curve_fit` 
 - For the linear fit, no additional learning takes place, it assumes the best linear fit using 3 points on the polynomial line created.
