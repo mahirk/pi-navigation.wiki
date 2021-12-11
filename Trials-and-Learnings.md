@@ -10,6 +10,7 @@ During trials and running I had walked around the TATA COLAB using the device. T
 
 > Note: Dark Blue lines are contours, light blue lines are polynomial regressions and black lines are linear regressions
 
+[Video](https://drive.google.com/file/d/15kPMRojqOIOaKkdfL8u9SBDcT8T1OdIA/view?usp=sharing)
 
 
 ## Learnings
@@ -30,7 +31,7 @@ _Feedback_: The system is very good at directions in a corridor, but fails when 
 
 I tested out the device in two different ways, some folks who were brave enough were asked to close their eyes and walk, while others were asked to walk with their sight. During the trials I noticed similar items as above i.e. the open space being a better area, and the distance sensor not being accurate enough, in addition, I noticed a few other things.
 
-- Sighted users tended to be distracted by their ability to see items around them and thus moved their head in directions different than the body. Specifically this causes the system to get a different view than the direction in which the body is facing, which 
+- Sighted users tended to be distracted by their ability to see items around them and thus moved their head in directions different than the body. Specifically this causes the system to get a different view than the direction in which the body is facing, which meant the instructions for the direction to turn would be different.
 
 ## What would I do different
 
