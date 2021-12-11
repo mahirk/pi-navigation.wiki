@@ -20,7 +20,7 @@ The program depends on opencv, scikit and a text to speech engine. The repositor
 (pi_nav) $ pip install -r requirements.txt
 ```
 
-### Running
+### Running the navigation program
 
 The program can be run using the following commands:
 ```
@@ -43,5 +43,46 @@ The `show_display` flag will allow you to run the program without requiring the 
 (pi_nav) src/ $ python main_nav.py --show_display 1
 ```
 
+### Running the speech program
 
-### Object Detection with Navigation
+Once the above file is running, it will automatically output to a local file, which will need to be read to provide instructions to the user. This can be done using the following command, in a new terminal window. Be sure to activate the venv.
+
+```
+src/ $ source pi_nav/bin/activate
+(pi_nav) src/ $ python quick_speak.py
+```
+
+Once you have these two files running, you are ready to get started!
+
+
+## Object Detection with Navigation
+
+There is a second file, called `object_detect.py`, which will run the navigation in object detection mode as well. There are more requirements needed in this file.
+
+> BEFORE PROCEEDING, PLEASE END ALL RUNNING NAV PROGRAMS
+
+### Installing additional dependencies
+
+> N.B.: Feel free to create a new venv for these requirements, but please be sure to re-run the steps from #1. 
+
+#### Tensorflow
+
+```
+(pi_nav) src/ $ wget https://github.com/bitsy-ai/tensorflow-arm-bin/releases/download/v2.4.0/tensorflow-2.4.0-cp37-none-linux_armv7l.whl
+(pi_nav) src/ $ pip install -r requirements_obj.txt
+```
+
+#### Other Deps
+```
+(pi_nav) src/ $ sudo apt -y install libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev libavcodec-dev libavformat-dev libswscale-dev libv4l-dev libxvidcore-dev libx264-dev
+(pi_nav) src/ $ sudo apt -y install qt4-dev-tools libatlas-base-dev libhdf5-103 
+```
+
+#### FAQ
+
+Q1. What do I do if I get an error of different builds of numpy?
+You should run the following:
+```
+(pi_nav) src/ $ pip install numpy -U
+```
+
