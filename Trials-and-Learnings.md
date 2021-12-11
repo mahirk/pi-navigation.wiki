@@ -10,7 +10,7 @@ During trials and running I had walked around the TATA COLAB using the device. T
 
 > Note: Dark Blue lines are contours, light blue lines are polynomial regressions and black lines are linear regressions
 
-[Video](https://drive.google.com/file/d/15kPMRojqOIOaKkdfL8u9SBDcT8T1OdIA/view?usp=sharing)
+[![](https://github.com/mahirk/pi-navigation/blob/main/assets/video_comp_1.png)](https://drive.google.com/file/d/15kPMRojqOIOaKkdfL8u9SBDcT8T1OdIA/view?usp=sharing)
 
 
 ## Learnings
