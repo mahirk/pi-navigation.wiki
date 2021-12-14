@@ -2,9 +2,7 @@ Following from the [Interactive Designs and Layout](https://github.com/mahirk/pi
 
 ## Home-Materials and Cardboard Prototype
 
-To check different versions of the glasses, I used multiple versions of prototypes. The first was a cardboard prototype, the idea behind this was to ensure that the device could be stable to stay on someones face with the camera and distance sensor. The prototype at this stage was not very strong/capable to staying on someones face. Instead I used pairs of old sunglasses to protoype the final designs and various iterations of the same. Here are some pictures of the same
-
-[INSERT IMAGE]
+To check different versions of the glasses, I used multiple versions of prototypes. The first was a cardboard prototype, the idea behind this was to ensure that the device could be stable to stay on someones face with the camera and distance sensor. The prototype at this stage was not very strong/capable to staying on someones face. Instead I used pairs of old sunglasses to protoype the final designs and various iterations of the same.
 
 
 ## 3D Sketches
